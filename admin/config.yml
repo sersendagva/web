@@ -1,0 +1,80 @@
+# GitHub хэрэглэгчийн нэр болон repository нэрээ солино.
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/physics-teacher-cms
+  branch: main
+  auth_methods:
+    - token
+
+media_folder: "assets/uploads"
+public_folder: "assets/uploads"
+
+site_url: https://YOUR_GITHUB_USERNAME.github.io/physics-teacher-cms
+display_url: https://YOUR_GITHUB_USERNAME.github.io/physics-teacher-cms
+locale: "mn"
+
+collections:
+  - name: "lessons"
+    label: "Хичээлүүд"
+    label_singular: "Хичээл"
+    folder: "content/lessons"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    summary: "{{grade}}-р анги | {{title}}"
+    fields:
+      - { label: "Хичээлийн нэр", name: "title", widget: "string" }
+      - label: "Анги"
+        name: "grade"
+        widget: "select"
+        options: ["6", "7", "8", "9", "10", "11", "12"]
+      - { label: "Бүлэг / сэдэв", name: "topic", widget: "string", required: false }
+      - { label: "Товч тайлбар", name: "summary", widget: "text" }
+      - { label: "Суралцахуйн зорилго", name: "objective", widget: "text", required: false }
+      - { label: "Хичээлийн агуулга (Markdown)", name: "body", widget: "markdown" }
+      - { label: "Видео холбоос (YouTube)", name: "video", widget: "string", required: false }
+      - { label: "PDF файл", name: "pdf", widget: "file", required: false }
+      - { label: "Нийтэлсэн огноо", name: "date", widget: "datetime" }
+
+  - name: "experiments"
+    label: "Туршилтууд"
+    label_singular: "Туршилт"
+    folder: "content/experiments"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Туршилтын нэр", name: "title", widget: "string" }
+      - { label: "Холбогдох анги", name: "grade", widget: "select", options: ["6", "7", "8", "9", "10", "11", "12"] }
+      - { label: "Товч тайлбар", name: "summary", widget: "text" }
+      - { label: "Зорилго", name: "objective", widget: "text" }
+      - { label: "Хэрэглэгдэхүүн", name: "materials", widget: "list" }
+      - { label: "Туршилтын заавар", name: "body", widget: "markdown" }
+      - { label: "Видео холбоос", name: "video", widget: "string", required: false }
+      - { label: "PDF заавар", name: "pdf", widget: "file", required: false }
+      - { label: "Огноо", name: "date", widget: "datetime" }
+
+  - name: "tests"
+    label: "Дасгал ба сорил"
+    label_singular: "Сорил"
+    folder: "content/tests"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Сорилын нэр", name: "title", widget: "string" }
+      - { label: "Анги", name: "grade", widget: "select", options: ["6", "7", "8", "9", "10", "11", "12"] }
+      - { label: "Товч тайлбар", name: "summary", widget: "text" }
+      - { label: "Заавар, тайлбар", name: "body", widget: "markdown", required: false }
+      - label: "Асуултууд"
+        name: "questions"
+        widget: "list"
+        fields:
+          - { label: "Асуулт", name: "question", widget: "string" }
+      - { label: "PDF материал", name: "pdf", widget: "file", required: false }
+      - { label: "Огноо", name: "date", widget: "datetime" }
