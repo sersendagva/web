@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Физикийн цахим хичээл, туршилт, сорилын сан">
+  <title>Physics Teacher | Физикийн цахим сан</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">Φ</span><span>PHYSICS <small>TEACHER</small></span></a>
+    <nav><a href="#lessons">Хичээл</a><a href="#experiments">Туршилт</a><a href="#tests">Сорил</a><a href="#about">Тухай</a><a class="admin-link" href="admin/">Багшийн хэсэг ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ЦАХИМ СУРГАЛТЫН ПЛАТФОРМ</span>
+        <h1>Физикийг <em>туршиж</em>,<br>ойлгож, хэрэглэе.</h1>
+        <p>6–12 дугаар ангийн физикийн хичээл, туршилт, дасгал бодлого, сорил болон интерактив материалын нэгдсэн сан.</p>
+        <div class="hero-actions"><a class="btn primary" href="#lessons">Хичээл үзэх <span>→</span></a><a class="btn ghost" href="#experiments">Туршилтууд</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="atom">⚛</div>
+        <div class="float-card card-a">F = ma <small>Ньютоны II хууль</small></div>
+        <div class="float-card card-b">E = mc² <small>Энерги ба масс</small></div>
+        <div class="float-card card-c">v = s/t <small>Хурд</small></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>6–12</strong><span>АНГИЙН ХИЧЭЭЛ</span></div>
+      <div><strong>∞</strong><span>СУРАЛЦАХ БОЛОМЖ</span></div>
+      <div><strong>01</strong><span>НЭГДСЭН САН</span></div>
+    </section>
+
+    <section class="content-section" id="lessons">
+      <div class="section-heading"><div><span class="eyebrow">СУРАЛЦАХУЙ</span><h2>Хичээлийн сан</h2><p>Анги, сэдэв эсвэл түлхүүр үгээр хайна уу.</p></div></div>
+      <div class="toolbar"><input id="search" type="search" placeholder="Хичээл хайх..." aria-label="Хичээл хайх"><select id="grade-filter" aria-label="Анги сонгох"><option value="">Бүх анги</option></select></div>
+      <div id="lessons-list" class="card-grid"><div class="loading">Хичээлүүдийг ачаалж байна…</div></div>
+    </section>
+
+    <section class="content-section tinted" id="experiments">
+      <div class="section-heading"><div><span class="eyebrow">СУДАЛЖ, ТУРШЪЯ</span><h2>Туршилтын сан</h2><p>Гарын доорх материалаар физикийг нээцгээе.</p></div></div>
+      <div id="experiments-list" class="card-grid"><div class="loading">Туршилтуудыг ачаалж байна…</div></div>
+    </section>
+
+    <section class="content-section" id="tests">
+      <div class="section-heading"><div><span class="eyebrow">ӨӨРИЙГӨӨ СОРЬ</span><h2>Дасгал ба сорил</h2><p>Мэдлэгээ бататгаж, ойлголтоо шалгаарай.</p></div></div>
+      <div id="tests-list" class="card-grid"><div class="loading">Сорилуудыг ачаалж байна…</div></div>
+    </section>
+
+    <section class="ai-banner" id="ai">
+      <div><span class="eyebrow">AI LEARNING ASSISTANT</span><h2>Физикийн ойлголтоо<br>AI-тай ярилцаж бататга.</h2><p>Асуултаа бэлдээд AI туслахад нээж, алхам алхмаар тайлбарлуулж болно.</p></div>
+      <a class="btn light" id="ai-link" href="https://chatgpt.com/" target="_blank" rel="noopener">AI туслах нээх ↗</a>
+    </section>
+  </main>
+
+  <footer id="about"><div class="brand"><span class="brand-mark">Φ</span><span>PHYSICS <small>TEACHER</small></span></div><p>Физикийн мэдлэгийг туршилт, бүтээлч сэтгэлгээгээр түгээе.</p><small>© <span id="year"></span> Physics Teacher CMS</small></footer>
+
+  <dialog id="content-dialog" class="content-dialog"><button class="dialog-close" id="dialog-close" aria-label="Хаах">×</button><div id="dialog-body"></div></dialog>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
